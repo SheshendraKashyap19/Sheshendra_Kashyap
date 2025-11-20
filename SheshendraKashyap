@@ -1,41 +1,38 @@
-# 👋 Hi, I'm Sheshendra Kashyap  
+I am a 2nd-year B.Tech Computer Science student at Anurag University, Hyderabad, developing a strong foundation in Java, Data Structures & Algorithms, and core computing fundamentals. I am deeply interested in understanding how systems and algorithms work at a conceptual level and enjoy building projects that strengthen my analytical and programming skills.
 
-🎓 B.Tech CSE Student at **Anurag University, Hyderabad**  
-💡 Passionate about **solving real-world problems**, especially in **defense, automation, and artificial intelligence**.  
-🌱 Currently exploring **Java, Data Structures & Algorithms**.  
+I am currently preparing for GATE, practicing DSA regularly, and working on academically oriented projects that improve my problem-solving ability. I am actively seeking Summer Research Internships at IIT/IISc, where I can contribute to real research problems, learn from expert faculty, and grow as a student researcher.
 
----
-## 🛠️ Tech Stack  
+Research Interests
 
-- Java  
-- C  
-- DSA
-- HTML
-- C++
-- Git  
-- GitHub  
+• Algorithms & Data Structures – optimization, algorithm design, complexity analysis
+• Machine Learning Foundations – basic models, classification, feature engineering
+• Systems & Software Engineering – OS fundamentals, concurrency, distributed thinking
+• Applied AI – recommender systems, automation, lightweight ML applications
+
+Selected Projects
+
+*Java Calculator Application
+A modular calculator implemented in Java, emphasizing clean structure, logic separation, and coding discipline.
+
+* Movie Recommendation System 
+A lightweight recommendation tool using collections, custom data structures,  and rule-based filtering.
+
+*News Detection System 
+A basic NLP-based classifier using text preprocessing, TF-IDF vectorization, and baseline ML models.
+
+*Sentiment Analysis Tool 
+An end-to-end sentiment classifier built with preprocessing, feature extraction, and standard machine learning techniques.
 
 
----
+Skills
 
-## 🚀 Featured Projects  
-- [📚 Book Exchange Platform](https://github.com/your-username/book-exchange) – Connects readers to share and recommend books.  
-- [💬 Java Chat App](https://github.com/your-username/chat-app-java) – Real-time chat application using Java + HTML.  
-- [🧩 DSA in C](https://github.com/your-username/DSA-in-C) – Implementation of fundamental data structures.  
-- [🤖 AI Drone Research](https://github.com/your-username/ai-drone-research) – Exploring AI-driven defense applications.  
+Languages: Java, C, C++, Python (beginner), HTML/CSS
+Core Areas: Data Structures & Algorithms, Object-Oriented Programming, ML basics
+Tools: Git, GitHub, VS Code, IntelliJ IDEA
+Interests: academic research, reading papers, exploring applied AI ideas
 
----
+Contact
 
-## 📊 GitHub Stats  
+Email: sheshendrakashyap0@gmail.com
 
-![Kashyap's GitHub stats](https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=tokyonight)
-
----
-
-## 📫 Connect with Me  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/your-link)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel)](https://your-portfolio-link.com)  
-
----
-✨ *Thanks for visiting my profile! Feel free to check out my repositories and connect with me.*
+GitHub: github.com/SheshendraKashyap19
